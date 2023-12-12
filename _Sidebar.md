@@ -1,0 +1,11 @@
+## 기획 문서
+* [기획서](https://github.com/silver-plate/SilverPlate-BE/wiki/%EA%B8%B0%ED%9A%8D)
+* [유저 시나리오](https://github.com/silver-plate/SilverPlate-BE/wiki/%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+## 규칙
+* [팀규칙](https://github.com/silver-plate/SilverPlate-BE/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+## 전체 회의록 
+* [11월 25일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/11%EC%9B%94-25%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [12월 3일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [12월 11일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) 
+## 백엔드 회의록
+* [12월 10일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-10%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
