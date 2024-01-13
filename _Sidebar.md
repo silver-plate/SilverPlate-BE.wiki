@@ -7,6 +7,10 @@
 ## 전체 회의록 
 * [11월 25일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/11%EC%9B%94-25%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [12월 3일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [12월 11일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) 
+* [12월 11일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [12월 17일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-17%EC%9D%BC--%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [첫번째 회고록 (12월 17일)](https://github.com/silver-plate/SilverPlate-BE/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D-(-4L-%ED%9A%8C%EA%B3%A0---%EA%B0%90%EC%A0%95-%ED%9A%8C%EA%B3%A0)) 
+* [12월 30일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-30%EC%9D%BC-%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [두번째 회고록 (12월 30일)](https://github.com/silver-plate/SilverPlate-BE/wiki/%EB%91%90-%EB%B2%88%EC%A7%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D-(-4L-%ED%9A%8C%EA%B3%A0----%EA%B0%90%EC%A0%95-%ED%9A%8C%EA%B3%A0))
 ## 백엔드 회의록
 * [12월 10일 온라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-10%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
