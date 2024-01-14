@@ -4,6 +4,9 @@
 ## 규칙
 * [팀규칙](https://github.com/silver-plate/SilverPlate-BE/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 * [개발 컨벤션](https://github.com/silver-plate/SilverPlate-BE/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+## 문서 작업
+* [Spring 6.1에 추가된 RestClient를 사용해봤다.](https://github.com/silver-plate/SilverPlate-BE/wiki/Spring-6.1%EC%97%90-%EC%B6%94%EA%B0%80%EB%90%9C-RestClient%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B4%A4%EB%8B%A4.)
 ## 전체 회의록 
 * [11월 25일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/11%EC%9B%94-25%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [12월 3일 오프라인 회의록](https://github.com/silver-plate/SilverPlate-BE/wiki/12%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
